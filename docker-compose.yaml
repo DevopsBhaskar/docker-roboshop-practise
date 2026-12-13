@@ -6,4 +6,4 @@ services:
     - mongodb
   mongodb:
     image: mongodb:v1
-    containter_name: mongodb
+    container_name: mongodb
